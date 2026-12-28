@@ -145,7 +145,7 @@ Cloud Run + Cloud SQL + Cloud Storage em São Paulo, provisionados por Terraform
 
 ## Rodando local
 
-Pré-requisitos: Node 22 e Docker.
+Pré-requisitos: Node 26 e Docker.
 
 ```bash
 docker compose up -d          # PostgreSQL local
