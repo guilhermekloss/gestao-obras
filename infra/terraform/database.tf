@@ -1,7 +1,7 @@
 # Sem redes autorizadas e com certificado de cliente: só conecta pelo Auth Proxy/connector (IAM).
 resource "google_sql_database_instance" "main" {
   name                = "${var.app_name}-pg"
-  database_version    = "POSTGRES_17"
+  database_version    = "POSTGRES_18"
   region              = var.region
   deletion_protection = true
 

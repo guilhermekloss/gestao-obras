@@ -11,7 +11,7 @@ GitHub (main) ──► GitHub Actions ──OIDC──► Workload Identity Fed
                    ▼
             Artifact Registry ──► Cloud Run "gestao-obras" (Next.js, escala 0–3)
                                      │  socket Unix /cloudsql (Auth Proxy embutido, IAM)
-                                     ├──► Cloud SQL PostgreSQL 17 (backups diários + PITR 7 dias)
+                                     ├──► Cloud SQL PostgreSQL 18 (backups diários + PITR 7 dias)
                                      ├──► Cloud Storage (fotos/anexos, privado, versionado)
                                      ├──► Secret Manager (DATABASE_URL, AUTH_SECRET, CHAVE_COFRE)
                                      └──► Sefaz / Ambiente Nacional (captura de NF-e, TLS com o A1)
@@ -146,6 +146,26 @@ O `terraform plan` falha com a conta na mensagem se `max_instancias` ou `db_cone
 ### Backups e restauração
 
 Backup automático diário (retenção de 14) + point-in-time recovery dos últimos 7 dias. Para restaurar: Console → SQL → gestao-obras-pg → Backups. Prefira **restaurar numa instância nova** (clone para um horário), conferir e só então apontar o app. Fotos e anexos têm versionamento no bucket: versões apagadas ou substituídas ficam 90 dias.
+
+### Trocar a versão principal do PostgreSQL
+
+O upgrade é feito no próprio Cloud SQL e **tira o banco do ar por alguns minutos**: combine um horário. Faça pelo `gcloud` **antes** de mergear a mudança em `database.tf`; depois o `terraform plan` não deve propor nada para a instância. No Cloud Shell:
+
+```bash
+I=gestao-obras-pg
+gcloud sql instances pre-check-major-version-upgrade $I --target-database-version=POSTGRES_18
+
+# ensaio num clone (cobrado enquanto existir): mostra quanto tempo leva
+gcloud sql instances clone $I $I-ensaio
+gcloud sql instances patch $I-ensaio --database-version=POSTGRES_18
+
+# produção
+gcloud sql backups create --instance=$I --description="antes do PostgreSQL 18"
+gcloud sql instances patch $I --database-version=POSTGRES_18
+gcloud sql instances describe $I --format="value(databaseVersion,state)"
+```
+
+Depois, entre no app, abra uma obra e lance uma nota. Pelo Auth Proxy, rode `ANALYZE;` para atualizar as estatísticas do banco. Não há como voltar a versão no lugar: para desfazer, restaure o backup numa instância com a versão antiga. Apague o clone do ensaio no fim.
 
 ## Segurança — o que já está configurado
 
