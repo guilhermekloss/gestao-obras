@@ -1,5 +1,5 @@
 import { addMonths, setDate, lastDayOfMonth } from "date-fns";
-import type { FormaPagto, StatusParcela } from "@prisma/client";
+import type { FormaPagto, StatusParcela } from "@/generated/prisma/client";
 
 type ParcelaGerada = {
   numero: number;

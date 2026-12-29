@@ -1,6 +1,7 @@
 .git
 .github
 .next
+src/generated
 node_modules
 uploads
 coverage

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { startOfDay, endOfDay, endOfWeek, endOfMonth, differenceInCalendarDays } from "date-fns";
 import { prisma } from "@/lib/prisma";
 import { exigirPapel } from "@/lib/auth";
-import type { Prisma } from "@prisma/client";
+import type { Prisma } from "@/generated/prisma/client";
 import { Button } from "@/components/ui/button";
 import { ComboboxFiltro } from "@/components/combobox-filtro";
 import { SelectNativo } from "@/components/select-nativo";

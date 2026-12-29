@@ -1,11 +1,12 @@
 import { test as base, expect } from "@playwright/test";
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient } from "../src/generated/prisma/client";
+import { criarAdapter } from "../src/lib/prisma-adapter";
 
 // Quem já existe antes do teste conta como tendo passado pelo assistente: o pop-up de boas-vindas
 // cobriria a tela. Quem testa o pop-up cria a própria pessoa (e-mail "assistente.*") dentro do teste;
 // ela fica de fora, senão outro worker a marcaria como vista no meio da execução.
 async function dispensarAssistente() {
-  const prisma = new PrismaClient();
+  const prisma = new PrismaClient({ adapter: criarAdapter() });
   try {
     await prisma.usuario.updateMany({ where: { assistenteVistoEm: null, NOT: { email: { startsWith: "assistente." } } }, data: { assistenteVistoEm: new Date() } });
   } finally {

@@ -1,5 +1,5 @@
 import { ApiError } from "@google/genai";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { z } from "zod";
 import { itensPara } from "@/components/nav-itens";
 import { clienteGemini } from "../gemini";

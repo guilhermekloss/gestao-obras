@@ -1,4 +1,4 @@
-import type { OrigemExecucaoSefaz, Prisma, StatusExecucaoSefaz } from "@prisma/client";
+import type { OrigemExecucaoSefaz, Prisma, StatusExecucaoSefaz } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { storage } from "@/lib/storage";
 import { registrarAtividade } from "@/lib/atividade";

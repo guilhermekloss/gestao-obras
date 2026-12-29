@@ -1,4 +1,4 @@
-import type { RegimeIbsCbs } from "@prisma/client";
+import type { RegimeIbsCbs } from "@/generated/prisma/client";
 import { dataParaInput } from "@/lib/format";
 import { indexarClassificacoes, type Classificacoes, type ItemParaCredito } from "./credito";
 import { custoDoItem } from "./custo-liquido";

@@ -1,5 +1,5 @@
 import type { NextAuthConfig } from "next-auth";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 
 const SESSAO_OCIOSA_S = 8 * 60 * 60;
 export const SESSAO_ABSOLUTA_MS = 7 * 24 * 60 * 60 * 1000;

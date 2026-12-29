@@ -1,3 +1,4 @@
+import "./prisma/carregar-env";
 import { defineConfig } from "@playwright/test";
 
 export default defineConfig({

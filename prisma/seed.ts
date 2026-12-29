@@ -1,7 +1,9 @@
-import { PrismaClient } from "@prisma/client";
+import "./carregar-env";
+import { PrismaClient } from "../src/generated/prisma/client";
+import { criarAdapter } from "../src/lib/prisma-adapter";
 import { hash } from "bcryptjs";
 
-const prisma = new PrismaClient();
+const prisma = new PrismaClient({ adapter: criarAdapter() });
 
 async function main() {
   const senha = process.env.SEED_ADMIN_SENHA ?? (process.env.NODE_ENV === "production" ? "" : "admin123");

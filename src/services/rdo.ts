@@ -1,4 +1,4 @@
-import type { CondicaoTrabalho, Role } from "@prisma/client";
+import type { CondicaoTrabalho, Role } from "@/generated/prisma/client";
 import { urlArquivoValida } from "./arquivos";
 
 type EfetivoItem = { funcao: string; qtd: number };

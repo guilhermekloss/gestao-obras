@@ -1,5 +1,5 @@
 // regras de rateio/parcelas vêm de services/ (as mesmas do servidor): não reimplementar aqui
-import type { FormaPagto, TipoDocumento, TipoItem } from "@prisma/client";
+import type { FormaPagto, TipoDocumento, TipoItem } from "@/generated/prisma/client";
 import {
   centsParaEditavel,
   dataParaInput,

@@ -151,6 +151,7 @@ Pré-requisitos: Node 26 e Docker.
 docker compose up -d          # PostgreSQL local
 npm install
 cp .env.example .env          # preencha o AUTH_SECRET
+npx prisma generate           # cliente do banco (refaça ao mudar o schema)
 npx prisma migrate dev        # cria as tabelas
 npm run db:seed               # usuário admin + 6 obras com etapas padrão
 npx tsx prisma/teste-fluxo.ts # opcional: dados de demonstração

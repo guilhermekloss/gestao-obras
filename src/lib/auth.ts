@@ -4,7 +4,7 @@ import NextAuth, { CredentialsSignin } from "next-auth";
 import Credentials from "next-auth/providers/credentials";
 import { compare, getRounds, hash } from "bcryptjs";
 import { prisma } from "@/lib/prisma";
-import type { Obra, Role } from "@prisma/client";
+import type { Obra, Role } from "@/generated/prisma/client";
 import { podeVerObra, restricaoDeObras, ultimoAcessoDesatualizado, type RestricaoObras } from "@/services/acesso";
 import {
   JANELA_MS,

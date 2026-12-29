@@ -1,4 +1,4 @@
-import type { Empresa } from "@prisma/client";
+import type { Empresa } from "@/generated/prisma/client";
 import { decifrar } from "@/lib/cofre";
 import { UFS, carregarEmpresa, cnpjsDe } from "@/services/empresa";
 import { carregarCertificado, cnpjsConsultaveis, infoDoCertificado, lerCertificadoPem, type Env, type InfoCertificado } from "./certificado";

@@ -20,8 +20,11 @@ RUN npx prisma generate && npm run build
 FROM base AS migrator
 ENV NODE_ENV=production
 COPY --from=builder --chown=node:node /app/node_modules ./node_modules
-COPY --chown=node:node package.json tsconfig.json ./
+COPY --chown=node:node package.json tsconfig.json prisma.config.ts ./
 COPY --chown=node:node prisma ./prisma
+# o seed de produção roda nesta imagem (docs/deploy-gcp.md)
+COPY --from=builder --chown=node:node /app/src/generated ./src/generated
+COPY --chown=node:node src/lib/prisma-adapter.ts ./src/lib/prisma-adapter.ts
 USER node
 CMD ["node_modules/.bin/prisma", "migrate", "deploy"]
 

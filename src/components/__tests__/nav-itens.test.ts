@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { agrupar, dividirBarra, itensPara, naRota, TITULOS } from "../nav-itens";
 
 const rotas = (role: Role) => itensPara(role).map((i) => i.href);

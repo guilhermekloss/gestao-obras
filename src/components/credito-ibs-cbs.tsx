@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { RegimeIbsCbs } from "@prisma/client";
+import type { RegimeIbsCbs } from "@/generated/prisma/client";
 import { formatarMoeda } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import type { AvisosCredito, ModoCusto } from "@/services/tributacao/custo-liquido";

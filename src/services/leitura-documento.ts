@@ -1,6 +1,6 @@
 // O que não fecha vira aviso, nada é consertado em silêncio: numa foto, diferença costuma ser erro de leitura.
 import { z } from "zod";
-import type { FormaPagto, TipoDocumento, TipoItem } from "@prisma/client";
+import type { FormaPagto, TipoDocumento, TipoItem } from "@/generated/prisma/client";
 import { formatarMoeda } from "@/lib/format";
 import { calcularTotalItem } from "./rateio";
 import { unitarioCoerente } from "./nfe-xml";

@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { Prisma } from "@prisma/client";
+import { Prisma } from "@/generated/prisma/client";
 import { CHAVE, comoPrisma, lancamento, novoBanco, type Banco } from "./lancamento-banco";
 
 vi.mock("@/lib/prisma", () => ({ prisma: {} }));
@@ -134,7 +134,7 @@ describe("registrarLancamento", () => {
 
   describe("corrida (P2002)", () => {
     const p2002 = (target: string[]) =>
-      new Prisma.PrismaClientKnownRequestError("unique", { code: "P2002", clientVersion: "x", meta: { target } });
+      new Prisma.PrismaClientKnownRequestError("unique", { code: "P2002", clientVersion: "x", meta: { driverAdapterError: { cause: { constraint: { index: `Tabela_${target.join("_")}_key` } } } } });
 
     it.each([
       [["fornecedorId", "numero"], /Já existe a NF 123 deste fornecedor/],

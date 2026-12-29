@@ -4,7 +4,7 @@ import { useState, useTransition, type Dispatch, type SetStateAction } from "rea
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";

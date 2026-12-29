@@ -1,4 +1,4 @@
-import type { StatusObra } from "@prisma/client";
+import type { StatusObra } from "@/generated/prisma/client";
 import { StatusBadge, type Estado } from "@/components/status-badge";
 
 const CONFIG: Record<StatusObra, { label: string; estado: Estado }> = {

@@ -1,6 +1,6 @@
 import type { ObraAutorizada } from "@/lib/auth";
 import { subDays } from "date-fns";
-import type { Prisma, Role } from "@prisma/client";
+import type { Prisma, Role } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import {
   linkAtividade,

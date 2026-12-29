@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { exigirPapel } from "@/lib/auth";
-import type { Prisma, TipoDocumento } from "@prisma/client";
+import type { Prisma, TipoDocumento } from "@/generated/prisma/client";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { idsDeNotasDivergentes } from "@/services/analises";

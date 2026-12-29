@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
 import { beforeAll, describe, expect, it, vi } from "vitest";
-import type { Empresa } from "@prisma/client";
+import type { Empresa } from "@/generated/prisma/client";
 
 vi.mock("@/lib/prisma", () => ({ prisma: {} }));
 const { cifrar, decifrar } = await import("@/lib/cofre");

@@ -3,7 +3,7 @@
 import { hash } from "bcryptjs";
 import { redirect } from "next/navigation";
 import { AuthError } from "next-auth";
-import { Prisma } from "@prisma/client";
+import { Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { signIn } from "@/lib/auth";
 import { registrarAtividade } from "@/lib/atividade";

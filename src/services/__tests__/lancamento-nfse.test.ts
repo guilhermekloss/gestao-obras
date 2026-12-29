@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { readFileSync } from "fs";
 import path from "path";
-import { Prisma } from "@prisma/client";
+import { Prisma } from "@/generated/prisma/client";
 import { CHAVE, comoPrisma, lancamento, novoBanco, type Banco } from "./lancamento-banco";
 import { dadosImportaveis, lancamentoDoXml, parseDocumentoXml } from "../documento-xml";
 import { chaveDocumentoValida, chaveNfseValida } from "../leitura-documento";
@@ -115,7 +115,7 @@ describe("registrarLancamento: NFS-e importada do XML", () => {
 
   it("corrida na chave (P2002): mensagem da NFS-e", async () => {
     db.notaFiscal.create.mockRejectedValue(
-      new Prisma.PrismaClientKnownRequestError("unique", { code: "P2002", clientVersion: "x", meta: { target: ["chaveNfe"] } }),
+      new Prisma.PrismaClientKnownRequestError("unique", { code: "P2002", clientVersion: "x", meta: { driverAdapterError: { cause: { constraint: { index: "NotaFiscal_chaveNfe_key" } } } } }),
     );
     const r = await registrarLancamento(daFixture(), { forcar: true }, comoPrisma(db));
     expect(r).toEqual({ ok: false, erro: "Esta NFS-e acabou de ser lançada por outra pessoa." });

@@ -1,5 +1,5 @@
 import { XMLParser, XMLValidator } from "fast-xml-parser";
-import type { FormaPagto, TipoItem } from "@prisma/client";
+import type { FormaPagto, TipoItem } from "@/generated/prisma/client";
 import { formatarDocumento, formatarMoeda } from "@/lib/format";
 import { calcularTotalItem } from "./rateio";
 import { extrairCnos, formatarCno } from "./cno";

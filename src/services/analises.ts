@@ -1,5 +1,5 @@
 import { startOfDay } from "date-fns";
-import type { Prisma, TipoDocumento, TipoItem } from "@prisma/client";
+import type { Prisma, TipoDocumento, TipoItem } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { dataParaInput, formatarData, formatarMoeda, formatarPercentBp } from "@/lib/format";
 import { BP_TOTAL, custoRateado } from "./rateio";

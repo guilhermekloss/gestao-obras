@@ -1,6 +1,6 @@
 import { revalidatePath } from "next/cache";
 import { unstable_rethrow } from "next/navigation";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { exigirAcessoObra, exigirPapel } from "./auth";
 import { comContextoDeAtividade, registrarAtividade } from "./atividade";
 import type { TipoAtividade } from "@/services/atividade";

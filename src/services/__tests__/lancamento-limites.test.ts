@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { Prisma } from "@prisma/client";
+import { Prisma } from "@/generated/prisma/client";
 import { formatarMoeda } from "@/lib/format";
 import { CHAVE, comoPrisma, lancamento, novoBanco, type Banco } from "./lancamento-banco";
 
@@ -17,7 +17,9 @@ const {
 
 const item = lancamento().itens[0];
 const p2002 = (target?: string[], code = "P2002") =>
-  new Prisma.PrismaClientKnownRequestError("unique", { code, clientVersion: "x", meta: target ? { target } : undefined });
+  new Prisma.PrismaClientKnownRequestError("unique", { code, clientVersion: "x", 
+    meta: target ? { driverAdapterError: { cause: { constraint: { index: `Tabela_${target.join("_")}_key` } } } } : undefined,
+  });
 
 describe("descricaoDoLancamento", () => {
   it("monta o texto do histórico com o rótulo do tipo e o valor", () => {
