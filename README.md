@@ -101,7 +101,7 @@ Próximas ondas (detalhe em [`docs/plano-evolucao.md`](docs/plano-evolucao.md)):
 
 ### Stack
 
-Next.js 16 (App Router, Server Actions) · TypeScript · Tailwind 4 + shadcn/ui · PostgreSQL + Prisma 6 · Auth.js v5 · Recharts · Tesseract (OCR local) · Google Cloud (Cloud Run, Cloud SQL, Cloud Storage, Secret Manager) · Terraform · GitHub Actions.
+Next.js 16 (App Router, Server Actions) · TypeScript · Tailwind 4 + shadcn/ui · PostgreSQL + Prisma 7 · Auth.js v5 · Recharts · Tesseract (OCR local) · Google Cloud (Cloud Run, Cloud SQL, Cloud Storage, Secret Manager) · Terraform · GitHub Actions.
 
 ### Arquitetura
 
