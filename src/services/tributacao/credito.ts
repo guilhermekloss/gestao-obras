@@ -1,4 +1,4 @@
-import type { RegimeIbsCbs } from "@prisma/client";
+import type { RegimeIbsCbs } from "@/generated/prisma/client";
 import { diaDe, ibsCbsDestacadoCents, INICIO_CREDITO_IBS_CBS, type ColunasCreditoIbsCbs } from "./ibs-cbs";
 
 // Crédito de IBS/CBS do adquirente (a construtora). Premissas, todas conservadoras:

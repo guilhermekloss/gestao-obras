@@ -1,4 +1,4 @@
-import type { ClassificacaoNomenclatura, Prisma, RegimeIbsCbs } from "@prisma/client";
+import type { ClassificacaoNomenclatura, Prisma, RegimeIbsCbs } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { dataParaInput } from "@/lib/format";
 import { carregarClassificacoes, memoDaTabela, type ClassificacaoTributariaRef } from "./classificacao-db";

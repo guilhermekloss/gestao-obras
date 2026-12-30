@@ -1,4 +1,4 @@
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { itensPara } from "@/components/nav-itens";
 
 export type TipoResultado = "acao" | "tela" | "obra" | "fornecedor" | "lancamento" | "material";

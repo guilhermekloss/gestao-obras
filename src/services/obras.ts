@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/prisma";
-import type { Prisma, StatusObra } from "@prisma/client";
+import type { Prisma, StatusObra } from "@/generated/prisma/client";
 import { whereObrasPermitidas, type RestricaoObras } from "./acesso";
 import { normalizarCno } from "./cno";
 

@@ -1,4 +1,4 @@
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { naRota } from "@/components/nav-itens";
 import { GUIAS } from "./guias";
 import { TOURS } from "./tours";

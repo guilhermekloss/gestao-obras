@@ -11,7 +11,7 @@ import { StatusBadge } from "@/components/status-badge";
 import { LINK_DA_LINHA, ListaDeDados, type ColunaDados } from "@/components/lista-de-dados";
 import { formatarMoeda, formatarData, dataParaInput } from "@/lib/format";
 import { TIPO_DOCUMENTO_BADGE, TIPO_DOCUMENTO_LABELS } from "@/services/financeiro";
-import type { TipoDocumento } from "@prisma/client";
+import type { TipoDocumento } from "@/generated/prisma/client";
 import { pagarParcelas, reabrirParcela } from "./actions";
 import { CheckCheck, OctagonAlert, Undo2 } from "lucide-react";
 import Link from "next/link";

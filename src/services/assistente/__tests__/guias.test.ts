@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { itensPara, naRota } from "@/components/nav-itens";
 import { GUIAS } from "../guias";
 import { TOURS } from "../tours";

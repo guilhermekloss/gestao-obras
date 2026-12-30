@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { Fornecedor, Prisma } from "@prisma/client";
+import type { Fornecedor, Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { variantesDocumento } from "./nfe-xml";
 import { normalizarDocumentoCadastro } from "./correspondencia-fornecedor";

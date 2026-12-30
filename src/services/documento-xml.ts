@@ -1,6 +1,6 @@
 // A tela "Importar XML" aceita NF-e e NFS-e: aqui se decide qual é e se monta o que os dois têm em comum para
 // gravar. Sem acesso ao banco: a prévia (client) e a action (servidor) usam as mesmas regras.
-import type { FormaPagto, TipoItem } from "@prisma/client";
+import type { FormaPagto, TipoItem } from "@/generated/prisma/client";
 import { parcelasDaNfe, parseNfeXml, type ItemNfe, type Nfe } from "./nfe-xml";
 import { observacaoDaNfse, pareceNfse, parseNfseXml, type Nfse } from "./nfse-xml";
 import type { FornecedorDoLancamento, Lancamento } from "./lancamento";

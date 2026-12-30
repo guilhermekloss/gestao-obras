@@ -12,7 +12,7 @@ import { AbaResumo } from "./abas/resumo";
 import { AbaCronograma } from "./abas/cronograma";
 import { AbaDiario } from "./abas/diario";
 import { AbaEquipe } from "./abas/equipe";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 
 export const metadata: Metadata = { title: "Obra" };
 

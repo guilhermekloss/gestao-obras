@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
-import { CondicaoTrabalho, Prisma } from "@prisma/client";
+import { CondicaoTrabalho, Prisma } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { inputParaData } from "@/lib/format";
 import { acaoDeEscrita, type ActionResult } from "@/lib/acao";

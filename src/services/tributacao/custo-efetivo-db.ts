@@ -1,4 +1,4 @@
-import { Prisma, type RegimeIbsCbs } from "@prisma/client";
+import { Prisma, type RegimeIbsCbs } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { inputParaData } from "@/lib/format";
 import { carregarRegimeIbsCbs } from "@/services/empresa";

@@ -1,4 +1,4 @@
-import { Prisma, type FormaPagto, type TipoDocumento, type TipoItem } from "@prisma/client";
+import { Prisma, type FormaPagto, type TipoDocumento, type TipoItem } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { dataParaInput, formatarMoeda, formatarPercentBp, inputParaData } from "@/lib/format";
 import { exigeNumero, gerarNumeroDocumento, PREFIXO_DOCUMENTO } from "./financeiro";
@@ -193,10 +193,16 @@ async function recusaDeDuplicidade(db: Db, l: Lancamento, numero: string, digita
   return null;
 }
 
+// O Prisma 7 informa o índice do banco ("NotaFiscal_chaveNfe_key"), que traz o nome das colunas.
+function indiceViolado(erro: Prisma.PrismaClientKnownRequestError): string {
+  const meta = erro.meta as { driverAdapterError?: { cause?: { constraint?: unknown } } } | undefined;
+  return JSON.stringify(meta?.driverAdapterError?.cause?.constraint ?? "");
+}
+
 // P2002 de corrida: outro lançamento ocupou a vaga entre a checagem e a gravação. Cada índice tem a sua mensagem.
 function recusaDeUnicidade(erro: unknown, l: Lancamento, numero: string): Recusa | null {
   if (!(erro instanceof Prisma.PrismaClientKnownRequestError) || erro.code !== "P2002") return null;
-  const alvo = String(erro.meta?.target ?? "");
+  const alvo = indiceViolado(erro);
   if (alvo.includes("chaveNfe")) {
     return { ok: false, erro: `Esta ${rotuloDaChave(l.chaveNfe ?? "").documento} acabou de ser lançada por outra pessoa.` };
   }

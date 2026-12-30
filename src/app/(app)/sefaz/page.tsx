@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import type { ManifestacaoSefaz, SituacaoDocumentoSefaz, StatusDocumentoSefaz, StatusExecucaoSefaz } from "@prisma/client";
+import type { ManifestacaoSefaz, SituacaoDocumentoSefaz, StatusDocumentoSefaz, StatusExecucaoSefaz } from "@/generated/prisma/client";
 import { Ban, FileSearch, RotateCcw, ShieldCheck } from "lucide-react";
 import { exigirPapel } from "@/lib/auth";
 import { formatarData, formatarDocumento, formatarMoeda, formatarTempoRelativo } from "@/lib/format";

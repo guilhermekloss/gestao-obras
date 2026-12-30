@@ -1,7 +1,7 @@
 "use client";
 
 import { formatarCno } from "@/services/cno";
-import type { Obra } from "@prisma/client";
+import type { Obra } from "@/generated/prisma/client";
 import { FormDialog } from "@/components/form-dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

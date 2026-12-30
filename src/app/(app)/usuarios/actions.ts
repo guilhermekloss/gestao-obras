@@ -3,7 +3,7 @@
 import { z } from "zod";
 import { hash } from "bcryptjs";
 import { headers } from "next/headers";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { acaoDeEscrita, type ActionResult } from "@/lib/acao";
 import { anotarAtividade } from "@/lib/atividade";

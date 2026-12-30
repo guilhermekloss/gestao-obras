@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { enviarArquivo, estourouPrazo, MSG_ENVIO_DEMOROU } from "@/lib/envio";
-import type { CondicaoTrabalho } from "@prisma/client";
+import type { CondicaoTrabalho } from "@/generated/prisma/client";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Accordion, AccordionItem, AccordionPanel, AccordionTrigger } from "@/components/ui/accordion";
 import { Input } from "@/components/ui/input";

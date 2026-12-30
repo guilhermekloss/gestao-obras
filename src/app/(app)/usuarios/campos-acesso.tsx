@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 import { LabelAjuda } from "@/components/campo-ajuda";
 import { SelectNativo } from "@/components/select-nativo";
 import { ROLE_DESCRICOES, ROLE_LABELS } from "@/services/acesso";

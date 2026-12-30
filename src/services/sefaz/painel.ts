@@ -1,4 +1,4 @@
-import type { ManifestacaoSefaz, Prisma, SituacaoDocumentoSefaz, StatusDocumentoSefaz, StatusExecucaoSefaz } from "@prisma/client";
+import type { ManifestacaoSefaz, Prisma, SituacaoDocumentoSefaz, StatusDocumentoSefaz, StatusExecucaoSefaz } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { storage } from "@/lib/storage";
 import { carregarFonte, situacaoDaConfig, type SituacaoConfig } from "./config";

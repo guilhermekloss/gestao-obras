@@ -1,6 +1,8 @@
-import { PrismaClient } from "@prisma/client";
+import "./carregar-env";
+import { PrismaClient } from "../src/generated/prisma/client";
+import { criarAdapter } from "../src/lib/prisma-adapter";
 
-const prisma = new PrismaClient();
+const prisma = new PrismaClient({ adapter: criarAdapter() });
 
 async function main() {
   const fornecedor = await prisma.fornecedor.upsert({

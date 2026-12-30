@@ -1,4 +1,4 @@
-import type { CondicaoTrabalho } from "@prisma/client";
+import type { CondicaoTrabalho } from "@/generated/prisma/client";
 import { StatusBadge, type Estado } from "@/components/status-badge";
 import { rotuloCondicao } from "@/services/rdo";
 

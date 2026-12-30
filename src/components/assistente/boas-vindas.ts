@@ -1,4 +1,4 @@
-import type { Role } from "@prisma/client";
+import type { Role } from "@/generated/prisma/client";
 
 // Sem valores em reais nem telas financeiras para CAMPO.
 export const BOAS_VINDAS: Record<Role, string[]> = {

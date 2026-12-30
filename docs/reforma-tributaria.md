@@ -107,7 +107,7 @@ Depois:
 
 1. Use um `<timestamp>` maior que o da última migration da pasta `prisma/migrations/`.
 2. Confira o cabeçalho do SQL: release, commit e data da base.
-3. Rode `npx prisma migrate dev` e `npx vitest run`. Os testes de classificação e de conferência
+3. Rode `npx prisma migrate dev`, `npx prisma generate` e `npx vitest run`. Os testes de classificação e de conferência
    pegam mudanças de formato.
 4. Abra um PR com a migration nova.
 

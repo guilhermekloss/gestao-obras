@@ -1,5 +1,5 @@
 import { addDays, startOfDay } from "date-fns";
-import type { FormaPagto, TipoDocumento } from "@prisma/client";
+import type { FormaPagto, TipoDocumento } from "@/generated/prisma/client";
 import { chaveMes } from "@/lib/format";
 import { custoRateado } from "./rateio";
 

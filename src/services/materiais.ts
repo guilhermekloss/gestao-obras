@@ -1,4 +1,4 @@
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 
 // "Insumo" significa o mesmo na curva ABC, na dependência de fornecedor e no detalhe do fornecedor.
 export function normalizarDescricao(descricao: string): string {

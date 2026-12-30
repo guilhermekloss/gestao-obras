@@ -1,5 +1,5 @@
 import { cache } from "react";
-import type { Prisma, RegimeIbsCbs } from "@prisma/client";
+import type { Prisma, RegimeIbsCbs } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { notasDaObra, notasParaAnalise } from "../custos";
 import { carregarRegimeIbsCbs } from "../empresa";

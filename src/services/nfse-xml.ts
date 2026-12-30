@@ -4,7 +4,7 @@
 // Valores: o custo da obra é o valor do serviço (menos descontos), não o líquido. A construtora paga o líquido ao
 // prestador e recolhe as retenções em guia; somando as duas coisas dá o mesmo valor, então a nota entra pelo bruto
 // (itens = total) e as parcelas separam o que vai ao prestador do que vira guia (ISS e federais).
-import type { FormaPagto } from "@prisma/client";
+import type { FormaPagto } from "@/generated/prisma/client";
 import { formatarMoeda } from "@/lib/format";
 import { calcularTotalItem } from "./rateio";
 import { extrairCnos, formatarCno, normalizarCno } from "./cno";

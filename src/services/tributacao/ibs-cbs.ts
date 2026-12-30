@@ -1,6 +1,6 @@
 // Tipos e regras básicas do IBS/CBS lidos dos documentos fiscais. Os nomes dos campos são os das colunas de ItemNota,
 // para o item lido do XML ir para o banco sem tradução. Sem acesso ao banco: pode ir para o client.
-import type { RegimeIbsCbs } from "@prisma/client";
+import type { RegimeIbsCbs } from "@/generated/prisma/client";
 import { dataParaInput } from "@/lib/format";
 
 export const REGIME_IBS_CBS_LABELS: Record<RegimeIbsCbs, string> = {

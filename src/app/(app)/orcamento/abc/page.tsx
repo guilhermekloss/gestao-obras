@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 import { LinkVoltar } from "@/components/link-voltar";
 import { exigirPapel } from "@/lib/auth";
 import { formatarMoeda, formatarPercentBp } from "@/lib/format";

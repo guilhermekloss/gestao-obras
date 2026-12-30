@@ -1,6 +1,6 @@
 import { EscolhaMaterial } from "../escolha-material";
 import type { MaterialCatalogo, VinculoMaterial } from "@/services/materiais";
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SelectNativo } from "@/components/select-nativo";

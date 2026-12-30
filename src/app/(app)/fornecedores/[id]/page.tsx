@@ -17,7 +17,7 @@ import { BP_TOTAL } from "@/services/rateio";
 import { acumular } from "@/services/custos";
 import { normalizarDescricao } from "@/services/materiais";
 import { formatarMoeda, formatarData, formatarPercentBp } from "@/lib/format";
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 import { ArrowLeft, AlertTriangle } from "lucide-react";
 
 export const metadata: Metadata = { title: "Fornecedor" };

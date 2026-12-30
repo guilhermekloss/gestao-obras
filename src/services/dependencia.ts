@@ -1,5 +1,5 @@
 import { prisma } from "@/lib/prisma";
-import type { TipoItem } from "@prisma/client";
+import type { TipoItem } from "@/generated/prisma/client";
 import { normalizarDescricao } from "./materiais";
 import { crtMaisRecente, type NotaComCrt } from "./tributacao/custo-efetivo";
 import type { CrtEmitente } from "./tributacao/ibs-cbs";

@@ -1,6 +1,6 @@
 import { cache } from "react";
 import { z } from "zod";
-import type { Empresa, Prisma, RegimeIbsCbs } from "@prisma/client";
+import type { Empresa, Prisma, RegimeIbsCbs } from "@/generated/prisma/client";
 import { prisma } from "@/lib/prisma";
 import { documentoValido } from "./leitura-documento";
 import { formatarDocumento } from "@/lib/format";

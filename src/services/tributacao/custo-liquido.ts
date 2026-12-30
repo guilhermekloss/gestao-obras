@@ -1,6 +1,6 @@
 // Custo da obra líquido do crédito de IBS/CBS. Puro: as notas e as classificações chegam prontas (ver custo-liquido-db.ts).
 // Mesma base do realizado de custos.ts: itens somados por nota e só então rateados, com o arredondamento por nota.
-import type { RegimeIbsCbs } from "@prisma/client";
+import type { RegimeIbsCbs } from "@/generated/prisma/client";
 import { custoRateado } from "../rateio";
 import {
   classificacaoVigente,
